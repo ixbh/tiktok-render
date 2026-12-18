@@ -1,0 +1,38 @@
+{
+  "_comment": "Shared defaults. Don't edit for one machine: put overrides in config.local.json (created by --setup, ignored by git). Empty string = auto-detect / built-in.",
+
+  "output_dir": "",
+
+  "resolve_script_lib": "",
+  "resolve_preset_clean": "preset for topaz then handbrake",
+  "resolve_preset_clean_file": "presets/resolve/preset for topaz then handbrake.xml",
+  "resolve_preset_final": "after topaz for handbrake",
+  "resolve_preset_final_file": "presets/resolve/after topaz for handbrake.xml",
+  "enhanced_bin": "Topaz Enhanced",
+
+  "topaz_dir": "",
+  "topaz_models": "",
+  "topaz_preset_file": "presets/topaz-back-into-divinci.json",
+  "topaz_enhance": {
+    "model": "prob-4",
+    "auto": 1,
+    "compress": 50,
+    "detail": 40,
+    "sharpen": 35,
+    "denoise": 15,
+    "dehalo": 0,
+    "deblur": -100,
+    "recoverOriginalDetailValue": 20
+  },
+  "keep_clean_avi": false,
+
+  "handbrake_cli": "",
+  "handbrake_preset_file": "presets/handbrake-quality-tiktok-method.json",
+  "handbrake_preset_name": "quality tiktok method",
+  "handbrake_gui_preset": "",
+
+  "drive_enabled": true,
+  "drive_folder": "TikTok Renders",
+
+  "python": null
+}

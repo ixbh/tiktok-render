@@ -1,0 +1,71 @@
+{
+    "date": "Sat Sep 12 18:36:09 2026 GMT-0500",
+    "editable": true,
+    "enabled": true,
+    "name": "back into divinci",
+    "path": "C:/ProgramData/Topaz Labs LLC/Topaz Video AI/presets/back into divinci.json",
+    "saveOutputSettings": false,
+    "settings": {
+        "enhance": {
+            "active": true,
+            "addNoise": 0,
+            "auto": 1,
+            "compress": 50,
+            "deblur": -100,
+            "dehalo": 0,
+            "denoise": 15,
+            "detail": 40,
+            "fieldOrder": 0,
+            "focusFixLevel": "Off",
+            "model": "prob-4",
+            "recoverOriginalDetailValue": 20,
+            "sharpen": 35,
+            "videoType": 1,
+            "isSecondEnhancement": false
+        },
+        "grain": {
+            "active": false,
+            "grain": 5,
+            "grainSize": 2
+        },
+        "hdr": {
+            "active": false,
+            "auto": 0,
+            "exposure": 0,
+            "fieldOrder": 0,
+            "hdrOutputTRC": 0,
+            "model": "hyp-1",
+            "saturation": 0,
+            "sdrInflectionPoint": 0.7,
+            "videoType": 1
+        },
+        "motionblur": {
+            "active": false,
+            "modelName": "thm-2"
+        },
+        "output": {
+            "active": true,
+            "cropToFit": false,
+            "customResolutionPriority": 0,
+            "lockAspectRatio": true,
+            "outSizeMethod": 0,
+            "outputPAR": 0
+        },
+        "slowmo": {
+            "active": false,
+            "duplicate": true,
+            "duplicateThreshold": 10,
+            "factor": 1,
+            "model": "apo-8"
+        },
+        "stabilize": {
+            "active": false,
+            "method": 1,
+            "reduceMotion": false,
+            "reduceMotionIteration": 2,
+            "rsc": false,
+            "smooth": 50
+        }
+    },
+    "veaiversion": "6.0.4"
+}
